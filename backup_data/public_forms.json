@@ -1,0 +1,58 @@
+[
+  {
+    "id": "form-h07jwyjh",
+    "name": "travel",
+    "slug": "travel",
+    "description": ".",
+    "active": true,
+    "createdAt": "2026-04-26T16:40:44.269Z",
+    "updatedAt": "2026-04-26T22:27:37",
+    "questions": [
+      {
+        "id": "q-h2caujl1",
+        "label": "yoshingiz",
+        "type": "text",
+        "required": false,
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "form-2myqji8w",
+    "name": "Turizm",
+    "slug": "turizm",
+    "description": "S",
+    "active": true,
+    "createdAt": "2026-04-26T15:37:38.652Z",
+    "updatedAt": "2026-04-26T20:37:39",
+    "questions": [
+      {
+        "id": "q-txaguka5",
+        "label": "Qaysi vaqtda qongiroq iqlish qulay",
+        "type": "select",
+        "required": false,
+        "options": []
+      }
+    ],
+    "isDefault": true
+  },
+  {
+    "id": "form-xv5a6k1s",
+    "name": "Instagram asosiy forma",
+    "slug": "instagram-asosiy-forma",
+    "description": "Instagram va story orqali tushadigan mijozlar uchun standart forma.",
+    "active": true,
+    "createdAt": "2026-04-26T14:57:35.942Z",
+    "updatedAt": null,
+    "questions": [
+      {
+        "id": "q-kbdjv6zd",
+        "label": "Qaysi sayohat bo'yicha?",
+        "type": "text",
+        "required": true,
+        "options": []
+      }
+    ],
+    "isDefault": false
+  }
+]

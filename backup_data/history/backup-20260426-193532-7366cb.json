@@ -1,0 +1,100 @@
+{
+  "app": "fly-evrika-crm",
+  "version": 1,
+  "exportedAt": "2026-04-26T14:35:32.208Z",
+  "state": {
+    "currentUserId": "user-7v5uz379",
+    "users": [
+      {
+        "id": "user-7v5uz379",
+        "fullName": "Azizbek Olimov",
+        "username": "azizbekolimov",
+        "password": "Admin@5070",
+        "role": "superadmin",
+        "phone": "+998 90 000 00 01",
+        "createdAt": "2026-04-26T14:33:20.231Z",
+        "active": true
+      },
+      {
+        "id": "user-ifcnt6zz",
+        "fullName": "Nodira Operator",
+        "username": "nodira",
+        "password": "fly123",
+        "role": "operator",
+        "phone": "+998 90 000 00 02",
+        "createdAt": "2026-04-26T14:33:20.231Z",
+        "active": true
+      }
+    ],
+    "forms": [
+      {
+        "id": "form-u4k781pc",
+        "name": "Instagram asosiy forma",
+        "slug": "instagram-asosiy-forma",
+        "description": "Instagram va story orqali tushadigan mijozlar uchun standart forma.",
+        "active": true,
+        "createdBy": "user-7v5uz379",
+        "createdAt": "2026-04-26T14:33:20.231Z",
+        "questions": [
+          {
+            "id": "q-tvvbo6pj",
+            "label": "Qaysi sayohat bo'yicha?",
+            "type": "text",
+            "required": true,
+            "options": []
+          }
+        ]
+      }
+    ],
+    "leads": [
+      {
+        "id": "lead-shdgsoe1",
+        "firstName": "Aziza",
+        "lastName": "Tursunova",
+        "phone": "+998901112233",
+        "source": "instagram",
+        "status": "instagram",
+        "assignedTo": "user-ifcnt6zz",
+        "createdAt": "2026-04-26T14:33:20.231Z",
+        "updatedAt": "2026-04-26T14:33:20.231Z",
+        "notes": "Story orqali forma to'ldirgan. Turkiya sayohati bo'yicha qiziqmoqda.",
+        "serviceAgentName": "Nodira Operator",
+        "answers": [
+          {
+            "question": "Qaysi sayohat bo'yicha?",
+            "answer": "Turkiya"
+          }
+        ],
+        "interactions": [
+          {
+            "id": "call-rqknvp9v",
+            "createdAt": "2026-04-26T14:33:20.231Z",
+            "createdBy": "user-ifcnt6zz",
+            "actorName": "Nodira Operator",
+            "status": "instagram",
+            "summary": "Instagram forma orqali tushgan yangi mijoz."
+          }
+        ]
+      }
+    ],
+    "ui": {
+      "route": "categories",
+      "lastCategoryRoute": "category-status-instagram",
+      "showCreateLeadForm": false,
+      "showInteractionForm": false,
+      "filters": {
+        "status": "instagram",
+        "source": "all",
+        "search": ""
+      },
+      "reportFilter": {
+        "mode": "daily",
+        "month": "2026-04",
+        "from": "2026-04-26",
+        "to": "2026-04-26"
+      },
+      "activeLeadId": "lead-shdgsoe1",
+      "publicSubmissionSuccess": ""
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "app": "fly-evrika-crm",
+  "version": 1,
+  "exportedAt": "2026-04-26T17:27:38.943Z",
+  "state": {
+    "currentUserId": "user-vmr9k8t9",
+    "users": [
+      {
+        "id": "user-vmr9k8t9",
+        "fullName": "Azizbek Olimov",
+        "username": "azizbekolimov",
+        "password": "Admin@5070",
+        "role": "superadmin",
+        "phone": "+998 90 000 00 01",
+        "createdAt": "2026-04-26T16:40:44.269Z",
+        "active": true
+      },
+      {
+        "id": "user-qz7va6vv",
+        "fullName": "Nodira Operator",
+        "username": "nodira",
+        "password": "fly123",
+        "role": "operator",
+        "phone": "+998 90 000 00 02",
+        "createdAt": "2026-04-26T16:40:44.269Z",
+        "active": true
+      }
+    ],
+    "forms": [
+      {
+        "id": "form-h07jwyjh",
+        "name": "travel",
+        "slug": "travel",
+        "description": ".",
+        "active": true,
+        "createdAt": "2026-04-26T16:40:44.269Z",
+        "updatedAt": "2026-04-26T22:27:37",
+        "questions": [
+          {
+            "id": "q-h2caujl1",
+            "label": "yoshingiz",
+            "type": "text",
+            "required": false,
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "form-2myqji8w",
+        "name": "Turizm",
+        "slug": "turizm",
+        "description": "S",
+        "active": true,
+        "createdAt": "2026-04-26T15:37:38.652Z",
+        "updatedAt": "2026-04-26T20:37:39",
+        "questions": [
+          {
+            "id": "q-txaguka5",
+            "label": "Qaysi vaqtda qongiroq iqlish qulay",
+            "type": "select",
+            "required": false,
+            "options": []
+          }
+        ],
+        "isDefault": true
+      },
+      {
+        "id": "form-xv5a6k1s",
+        "name": "Instagram asosiy forma",
+        "slug": "instagram-asosiy-forma",
+        "description": "Instagram va story orqali tushadigan mijozlar uchun standart forma.",
+        "active": true,
+        "createdAt": "2026-04-26T14:57:35.942Z",
+        "updatedAt": null,
+        "questions": [
+          {
+            "id": "q-kbdjv6zd",
+            "label": "Qaysi sayohat bo'yicha?",
+            "type": "text",
+            "required": true,
+            "options": []
+          }
+        ],
+        "isDefault": false
+      }
+    ],
+    "leads": [
+      {
+        "id": "lead-rr1jqbvi",
+        "firstName": "Aziza",
+        "lastName": "Tursunova",
+        "phone": "+998901112233",
+        "source": "instagram",
+        "status": "instagram",
+        "assignedTo": "user-qz7va6vv",
+        "createdAt": "2026-04-26T16:40:44.269Z",
+        "updatedAt": "2026-04-26T16:40:44.269Z",
+        "notes": "Story orqali forma to'ldirgan. Turkiya sayohati bo'yicha qiziqmoqda.",
+        "serviceAgentName": "Nodira Operator",
+        "answers": [
+          {
+            "question": "Qaysi sayohat bo'yicha?",
+            "answer": "Turkiya"
+          }
+        ],
+        "interactions": [
+          {
+            "id": "call-0pktqe4b",
+            "createdAt": "2026-04-26T16:40:44.269Z",
+            "createdBy": "user-qz7va6vv",
+            "actorName": "Nodira Operator",
+            "status": "instagram",
+            "summary": "Instagram forma orqali tushgan yangi mijoz."
+          }
+        ]
+      }
+    ],
+    "ui": {
+      "route": "forms",
+      "lastCategoryRoute": "category-status-new",
+      "showCreateLeadForm": false,
+      "showInteractionForm": false,
+      "filters": {
+        "status": "all",
+        "source": "all",
+        "search": ""
+      },
+      "reportFilter": {
+        "mode": "daily",
+        "month": "2026-04",
+        "from": "2026-04-26",
+        "to": "2026-04-26"
+      },
+      "activeLeadId": "lead-rr1jqbvi",
+      "editingFormId": null,
+      "publicSubmissionSuccess": ""
+    }
+  }
+}

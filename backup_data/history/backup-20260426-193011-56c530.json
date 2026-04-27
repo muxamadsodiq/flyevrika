@@ -1,0 +1,126 @@
+{
+  "app": "fly-evrika-crm",
+  "version": 1,
+  "exportedAt": "2026-04-26T14:30:10.837Z",
+  "state": {
+    "currentUserId": null,
+    "users": [
+      {
+        "id": "user-es5yt5pe",
+        "fullName": "Azizbek Olimov",
+        "username": "azizbekolimov",
+        "password": "Admin@5070",
+        "role": "superadmin",
+        "phone": "+998 90 000 00 01",
+        "createdAt": "2026-04-26T14:30:09.634Z",
+        "active": true
+      },
+      {
+        "id": "user-2zyltcw9",
+        "fullName": "Nodira Operator",
+        "username": "nodira",
+        "password": "fly123",
+        "role": "operator",
+        "phone": "+998 90 000 00 02",
+        "createdAt": "2026-04-26T14:30:09.634Z",
+        "active": true
+      }
+    ],
+    "forms": [
+      {
+        "id": "form-9y7vs8fv",
+        "name": "Instagram asosiy forma",
+        "slug": "instagram-asosiy-forma",
+        "description": "Instagram va story orqali tushadigan mijozlar uchun standart forma.",
+        "active": true,
+        "createdBy": "user-es5yt5pe",
+        "createdAt": "2026-04-26T14:30:09.634Z",
+        "questions": [
+          {
+            "id": "q-g5vd6q26",
+            "label": "Qaysi xizmat qiziqtiradi?",
+            "type": "select",
+            "required": true,
+            "options": [
+              "Viza",
+              "O'qish",
+              "Sayohat",
+              "Konsultatsiya"
+            ]
+          },
+          {
+            "id": "q-as0rqqj9",
+            "label": "Qaysi davlatga qiziqasiz?",
+            "type": "text",
+            "required": false,
+            "options": []
+          },
+          {
+            "id": "q-3tsjeyuc",
+            "label": "Qulay qo'ng'iroq vaqti",
+            "type": "text",
+            "required": false,
+            "options": []
+          }
+        ]
+      }
+    ],
+    "leads": [
+      {
+        "id": "lead-yrom5b2r",
+        "firstName": "Aziza",
+        "lastName": "Tursunova",
+        "phone": "+998901112233",
+        "source": "instagram",
+        "status": "instagram",
+        "assignedTo": "user-2zyltcw9",
+        "createdAt": "2026-04-26T14:30:09.634Z",
+        "updatedAt": "2026-04-26T14:30:09.634Z",
+        "notes": "Story orqali forma to'ldirgan. Viza bo'yicha qiziqmoqda.",
+        "serviceAgentName": "Nodira Operator",
+        "answers": [
+          {
+            "question": "Qaysi xizmat qiziqtiradi?",
+            "answer": "Viza"
+          },
+          {
+            "question": "Qaysi davlatga qiziqasiz?",
+            "answer": "Turkiya"
+          },
+          {
+            "question": "Qulay qo'ng'iroq vaqti",
+            "answer": "Ertaga 11:00"
+          }
+        ],
+        "interactions": [
+          {
+            "id": "call-snj23gdc",
+            "createdAt": "2026-04-26T14:30:09.634Z",
+            "createdBy": "user-2zyltcw9",
+            "actorName": "Nodira Operator",
+            "status": "instagram",
+            "summary": "Instagram forma orqali tushgan yangi mijoz."
+          }
+        ]
+      }
+    ],
+    "ui": {
+      "route": "public:form-vwjkhr6x",
+      "lastCategoryRoute": "category-status-new",
+      "showCreateLeadForm": false,
+      "showInteractionForm": false,
+      "filters": {
+        "status": "all",
+        "source": "all",
+        "search": ""
+      },
+      "reportFilter": {
+        "mode": "daily",
+        "month": "2026-04",
+        "from": "2026-04-26",
+        "to": "2026-04-26"
+      },
+      "activeLeadId": "lead-yrom5b2r"
+    }
+  }
+}
